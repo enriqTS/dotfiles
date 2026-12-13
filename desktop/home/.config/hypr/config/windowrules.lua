@@ -103,9 +103,9 @@ hl.window_rule({
     no_focus = true,
 })
 
--- Awakened PoE Trade overlay: no blur/opacity/decorations over the game
+-- Awakened PoE Trade / Exiled Exchange 2 overlays: no blur/opacity/decorations over the game
 hl.window_rule({
-    match     = { class = "^(awakened-poe-trade)$" },
+    match     = { class = "^(awakened-poe-trade|exiled-exchange-2)$" },
     no_blur   = true,
     opacity   = "1.0 override",
     no_shadow = true,
